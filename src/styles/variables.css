@@ -1,0 +1,24 @@
+:root{
+
+    /*background collors*/
+    --back-home: #EDEDF9;
+    --back-box: #FFFFFF;
+    --back-box2: #fcfcfc;
+    --back-box3: #F2F2F2;
+    --back-gradient1: #8AA0DC;
+    --back-gradient2: #E7ECF2;
+    --border-color: #e9e7e7;
+
+    /*texxxt colors*/
+    --color-text1: #FEBC64;
+    --color-text2: #8F9091;
+    --color-text3: #ffffff;
+
+    /* Input colors*/
+    --input-color: #F4F4F4;
+
+    /*buttons colors*/
+    --color-but1: #FEBC64;
+    --color-but2: #EDEDF9;
+    --color-but3: #F4F4F4;
+}

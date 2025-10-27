@@ -1,0 +1,66 @@
+/* ===========================
+   BASE STYLES
+=========================== */
+
+.bannerSignUp{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-image:url('../../assets/pexels-pixabay-258100.jpg') ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 50%;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+}
+
+.backgroundSignUp-dark{
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.178);
+    z-index: 1;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+}
+
+.bannerInfSignUp{
+    margin-left: 50px;
+    margin-right: 50px;
+    z-index: 2;
+}
+
+.bannerTitleSignUp{
+    margin-bottom:50px ;
+}
+
+.bannerTitleSignUp h1{
+    font-size: 46px;
+    color: var(--color-text3);
+}
+
+.bannerTitleSignUp strong{
+    color: var(--color-text1);
+    font-size: 64px;
+}
+
+.bannerDescriptionSignUp p{
+    color: var(--color-text3);
+    font-size: 20px;
+}
+
+/* ===========================
+   RESPONSIVE STYLES
+=========================== */
+
+/* <=1080PX */
+@media(max-width:1080px){
+    .bannerTitleSignUp h1 {font-size: 36px}
+    .bannerTitleSignUp strong {font-size: 56px}
+    .bannerDescriptionSignUp p {font-size: 16px;}
+}

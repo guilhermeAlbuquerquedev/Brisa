@@ -1,0 +1,32 @@
+.formFields{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.formFields label{
+    color: var(--color-text2);
+    margin-bottom: 12px;
+}
+
+.formFields input{
+    height: 55px;
+    width: 100%;
+    padding: 15px ;
+    background-color: var(--input-color);
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 40px ;
+}
+
+/* ===========================
+   RESPONSIVE STYLES
+=========================== */
+
+/* <=1080PX */
+@media(max-width:1180px){
+    .formFields input{
+        height: 45px;
+        margin-bottom: 30px ;
+    }
+}

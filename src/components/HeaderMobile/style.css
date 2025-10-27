@@ -1,0 +1,124 @@
+/* ===========================
+   MOBILE MENU ICON
+=========================== */
+.mobile-menu-icon {
+    display: block;
+    color: var(--color-text2);
+    cursor: pointer;
+    border: none;
+    margin: 0 auto;
+}
+
+.mobile-menu-icon a svg {
+    font-size: 26px;
+}
+
+/* ===========================
+   MOBILE MENU CONTAINER
+=========================== */
+.mobile-menu {
+    display: none;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    background-color: var(--back-box);
+    padding: 20px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    gap: 25px;
+}
+
+/* ===========================
+   SEARCH
+=========================== */
+.mobile-search {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.mobile-search input {
+    width: 90%;
+    height: 40px;
+    padding: 8px;
+    border: none;
+    background-color: var(--input-color);
+    border-radius: 8px 0 0 8px;
+}
+
+.mobile-search button {
+    width: 10%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background-color: var(--color-but1);
+    color: var(--color-text3);
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+}
+
+/* ===========================
+   NAVIGATION
+=========================== */
+.mobile-nav {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.mobile-nav a {
+    width: 100%;
+    text-align: center;
+    background-color: var(--color-but3);
+    color: var(--color-text2);
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* ===========================
+   AUTH BUTTONS
+=========================== */
+.mobile-auth {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.btm {
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.mobile-login,
+.mobile-logout {
+    background-color: var(--color-but2);
+    color: var(--color-text2);
+}
+
+.mobile-signup {
+    background-color: var(--color-but1);
+    color: var(--color-text3);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 970px) {
+    .mobile-menu.open {
+        display: flex;
+    }
+}

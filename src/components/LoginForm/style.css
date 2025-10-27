@@ -1,0 +1,87 @@
+/* ===========================
+   BASE STYLES
+=========================== */
+
+.loginContainer{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    width: 50%;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+    background-color: var(--back-box);
+}
+
+.formLogin{
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+
+}
+
+.titleLogin h1{
+    color: var(--color-text1);
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+.buttonLogin{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.buttonLogin button{
+    height:60px ;
+    width: 50%;
+    background-color: var(--color-but1);
+    border-radius: 10px;
+    border: none;
+    color: var(--color-text3);
+    font-size: 20px;
+    cursor: pointer;
+    margin-bottom: 8px;
+}
+
+.buttonLogin p{
+    color: var(--color-text1);
+}
+
+.buttonLogin a{
+    color: var(--color-text1);
+    text-decoration: none;
+    font-weight: bolder;
+}
+
+/* ===========================
+   RESPONSIVE STYLES
+=========================== */
+
+/* <=1366PX */
+@media(max-width:1366px){
+    .formLogin {padding: 20px;}
+}
+
+/* <=1080PX */
+@media(max-width:1180px){
+    .buttonLogin button{
+        height: 45px;
+        font-size: 16px;
+    }
+
+   .titleLogin h1 {font-size: 28px; margin-bottom: 20px;}
+   .buttonLogin {margin-top: 10px;}
+   .buttonLogin p {font-size: 14px;}
+}
+
+/* <=910PX */
+@media(max-width:910px){
+    .loginContainer {width: 100%; border-radius: 20px;}
+}
+
+/* <=375PX */
+@media(max-width:375px){
+    .buttonLogin p {font-size: 12px;}
+}

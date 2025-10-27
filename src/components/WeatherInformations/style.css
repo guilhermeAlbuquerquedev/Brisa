@@ -1,0 +1,223 @@
+/* ===========================
+   BASE STYLES
+=========================== */
+
+.weather-inf{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.main-inf,
+.secondary-inf {
+    background-color: var(--back-box);
+    border-radius: 20px;
+    padding: 40px;
+    height: 330px;
+}
+
+.main-inf{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.secondary-inf {
+    width: 55%;
+    display: flex;
+    align-items: center;
+}
+
+.inf-title{
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.inf-title h1{
+    font-size:46px;
+    margin-bottom: 5px;
+    color: var(--color-text2);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 70%;  
+}
+
+.inf-title h3{
+    font-size: 24px;
+    color: var(--color-text1);
+    text-transform: capitalize;
+}
+
+.favorite{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.favorite a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    background-color: var(--color-but1);
+    color: var(--color-text3);
+    border-radius: 8px;
+    font-size: 16px;
+    padding: 10px;
+}
+
+.temperature-inf{
+    display: flex;
+    align-items: center;
+}
+
+.temperature-inf span{
+    font-size: 72px;
+    color: var(--color-text2);
+}
+
+.temperature-inf img{
+    margin-right: 10px;
+    width: 90px;
+    height: auto;
+}
+
+.sun-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    margin-right: 30px;
+}
+
+.sun-img img{
+    width: 250px;
+    height: auto;
+}
+
+.weather-details div{
+    margin-bottom: 15px;
+}
+
+.weather-details h2{
+    font-size: 28px;
+    color: var(--color-text1);
+    margin-bottom: 8px;
+}
+
+.weather-details span{
+    font-size: 18px;
+    color: var(--color-text2);
+    font-weight: bolder;
+}
+
+/* ===========================
+   RESPONSIVE STYLES
+=========================== */
+
+/* <=1440PX */
+@media(max-width:1440px){
+    .main-inf, .secondary-inf {
+        height: 250px;
+        padding: 30px;
+    }
+
+    .inf-title h1{ font-size:36px;}
+    .inf-title h3{font-size: 20px;}
+    .temperature-inf span{font-size: 68px;}
+    .sun-img img{width: 200px;}
+    .weather-details h2{font-size: 24px;}
+    .weather-details span{font-size: 16px;}
+}
+
+/* <=1240PX */
+@media(max-width:1240px){
+    .inf-title h1{font-size:32px;}
+    .favorite a {font-size: 14px; padding: 8px;}
+    .temperature-inf span {font-size: 60px;}
+    .temperature-inf img {width: 80px;}
+    .sun-img img {width: 170px;}
+    .weather-details h2 {font-size: 20px;}
+}
+
+/* <=1085PX */
+@media(max-width:1085px){
+    .inf-title h1 {font-size:30px;}
+    .favorite a {padding: 6px;}
+    .inf-title h3 {font-size: 18px;}
+    .temperature-inf span {font-size: 55px;}
+    .sun-img img {width: 150px;}
+    .weather-details h2 {font-size: 16px;}
+    .weather-details span {font-size: 14px;}
+}
+
+/* <= 970PX (Tablet) */
+@media(max-width:970px){
+    .weather-inf{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main-inf, .secondary-inf{
+        width: 100%;
+        height: 290px;
+    }
+
+    .inf-title h1 { font-size:40px;}
+    .inf-title h3 {font-size: 22px;}
+    .favorite a {font-size: 16px; padding: 10px;}
+    .temperature-inf span {font-size: 68px;}
+    .sun-img img {width: 200px;}
+    .weather-details h2 {font-size: 24px;}
+    .weather-details span {font-size: 18px;}
+}
+
+/* <= 725PX */
+@media(max-width:725px){
+    .inf-title h1 {font-size:28px;}
+    .temperature-inf span {font-size: 60px;}
+    .temperature-inf img {width: 70px;}
+    .sun-img img {width: 160px;}
+    .weather-details h2 {font-size: 20px;}
+    .weather-details span {font-size: 16px;}
+}
+
+/* <= 641PX */
+@media(max-width:641px){
+    .weather-details, .inf-title, .weather-details div{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .inf-title{
+        margin-bottom: 10px;
+        gap: 30px;
+    }
+
+    .favorite{
+        flex-direction: column;
+        gap: 0px;
+    }
+
+    .inf-title h1 {max-width: 100%;}
+    .temperature-inf img {display: none;}
+    .main-inf {align-items: center;}
+    .sun-img {display: none;}
+    .weather-details h2 {font-size: 26px;}
+    .weather-details span {font-size: 18px;}
+    
+}
+
+/* <= 410PX */
+@media(max-width:410px){
+    .weather-details h2 {font-size: 22px;}
+    .weather-details span {font-size: 18px;}
+}
+
+

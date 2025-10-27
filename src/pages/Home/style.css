@@ -1,0 +1,39 @@
+/* ===========================
+   BASE STYLES
+=========================== */
+
+.weather-container{
+    width: 85%;
+    height: 100%;
+    margin: 85px 20px 20px 20px; /* Compensa o header absoluto */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.alert-message{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 0.5rem;
+    color: var(--color-text2);
+}
+
+.alert-message svg{
+    font-size: 52px;
+}
+
+/* ===========================
+   RESPONSIVE STYLES
+=========================== */
+
+/* <= 410PX */
+@media(max-width:410px){
+    .weather-container {width: 100%;}
+}

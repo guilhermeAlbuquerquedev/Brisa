@@ -1,0 +1,123 @@
+/* ===========================
+   BASE STYLES
+=========================== */
+
+.favorites-container{
+    width: 85%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 85px 20px 20px 20px; /* Compensa o header absoluto */
+}
+
+.favorites-container h1{
+    color: var(--color-text2);
+    margin-bottom: 20px;
+}
+
+.favorite-locations{
+    background-color: var(--back-box);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-height: 60vh;
+    overflow: auto;
+    padding: 20px;
+    border-radius: 20px;
+    gap: 20px;
+}
+
+.location{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px;
+    align-items: center;
+    gap: 35px;
+}
+
+.locationInf{
+    display: flex;
+    width: 50%;
+    gap: 15px;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.locationInf span{
+    font-size: 26px;
+    color: var(--color-text2);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 60%;   
+}
+
+.locationInf p{
+    font-size: 22px;
+    color: var(--color-text1);
+}
+
+.locationbts{
+    display: flex;
+    justify-content: flex-end;
+    width: 50%;
+    gap: 15px;
+}
+
+.btn-Details, .btn-Delete{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 50px;
+    text-decoration: none;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-Details{
+    background-color: var(--color-but1);
+    color: var(--color-text3);
+}
+
+.btn-Delete{
+    background-color: var(--color-but2);
+    color: var(--color-text2);
+}
+
+/* ===========================
+   RESPONSIVE STYLES
+=========================== */
+
+/* <= 970X */
+@media(max-width:970px){
+    .btn-Details, .btn-Delete{
+        width: 80px;
+        height: 40px;
+        border-radius: 10px;
+        font-size: 14px;
+    }
+
+    .favorites-container {width: 100%;}
+}
+
+/* <= 620PX */
+@media(max-width:620px){
+    .location {
+        flex-direction: column; 
+        gap: 10px;
+        justify-content: center;
+        align-items: flex-start;
+    }
+
+    .favorite-locations {gap: 40px;}
+    .locationInf {width: 100%;}
+    .locationbts {justify-content: flex-start; width: 100%;}
+    .locationInf span {font-size: 22px;}
+    .locationInf p {font-size: 18px;}
+}

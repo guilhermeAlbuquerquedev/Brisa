@@ -1,0 +1,154 @@
+/* ===========================
+   BASE STYLES
+=========================== */
+header {
+    width: 90%;
+    height: 65px;
+    position: fixed;
+    top: 30px;
+    background-color: var(--back-box);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+.logo {
+    color: var(--color-text1);
+    font-size: 32px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navegation {
+    display: flex;
+    gap: 2rem;
+    font-size: 18px;
+    color: var(--color-text2);
+}
+
+.navegation a {
+    text-decoration: none;
+    color: var(--color-text2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search input {
+    width: 700px;
+    height: 50px;
+    border: none;
+    background-color: var(--input-color);
+    padding: 15px;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+}
+
+.search button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 60px;
+    border: none;
+    background-color: var(--color-but1);
+    color: var(--color-text3);
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+    cursor: pointer;
+}
+
+.search button svg {
+    font-size: 20px;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 30px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 50px;
+    text-decoration: none;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-primary {
+    background-color: var(--color-but1);
+    color: var(--color-text3);
+}
+
+.btn-secondary {
+    background-color: var(--color-but2);
+    color: var(--color-text2);
+}
+
+/* ===========================
+   RESPONSIVE STYLES
+=========================== */
+
+/* <=1590px */
+@media (max-width: 1590px) {
+    .logo { font-size: 30px; }
+    .navegation { font-size: 16px; gap: 1.5rem; }
+    .search input { width: 600px; }
+    .auth-buttons { gap: 20px; }
+    .btn { width: 85px; }
+}
+
+/* <=1430px */
+@media (max-width: 1430px) {
+    .logo { font-size: 28px; }
+    .navegation { font-size: 14px; }
+    .search input { width: 500px; }
+}
+
+/* <=1290px */
+@media (max-width: 1290px) {
+    .logo { font-size: 26px; }
+    .search input { width: 400px; }
+}
+
+/* <=1170px */
+@media (max-width: 1170px) {
+    .logo { font-size: 24px; }
+    .search input { width: 350px; height: 45px; }
+    .search button { width: 45px; height: 45px; }
+    .search button svg { font-size: 16px; }
+    .btn { width: 80px; font-size: 14px; height: 45px; }
+}
+
+/* <=1070px */
+@media (max-width: 1070px) {
+    header { padding: 8px 30px; }
+    .logo { font-size: 24px; }
+    .navegation { gap: 1rem; }
+    .search input { width: 300px; }
+    .auth-buttons { gap: 10px; }
+    .btn { width: 75px; }
+}
+
+/* <=970px (Mobile Menu) */
+@media (max-width: 970px) {
+    .navegation,
+    .search,
+    .auth-buttons {
+        display: none;
+    }
+}

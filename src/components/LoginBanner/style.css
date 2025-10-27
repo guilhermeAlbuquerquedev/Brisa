@@ -1,0 +1,65 @@
+/* ===========================
+   BASE STYLES
+=========================== */
+
+.bannerLogin{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-image:url('../../assets/pexels-eugene-golovesov-1810803-30999801.jpg') ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 50%;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+}
+
+.backgroundLogin-dark{
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.178);
+    z-index: 1;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+}
+
+.bannerInfLogin{
+    padding: 50px;
+    z-index: 2;
+}
+
+.bannerTitleLogin{
+    margin-bottom:50px ;
+}
+
+.bannerTitleLogin h1{
+    font-size: 46px;
+    color: var(--color-text3);
+}
+
+.bannerTitleLogin strong{
+    color: var(--color-text1);
+    font-size: 64px;
+}
+
+.bannerDescriptionLogin p{
+    color: var(--color-text3);
+    font-size: 20px;
+}
+
+/* ===========================
+   RESPONSIVE STYLES
+=========================== */
+
+/* <=1080PX */
+@media(max-width:1180px){
+    .bannerTitleLogin h1 {font-size: 36px}
+    .bannerTitleLogin strong {font-size: 56px}
+    .bannerDescriptionLogin p {font-size: 16px;}
+}

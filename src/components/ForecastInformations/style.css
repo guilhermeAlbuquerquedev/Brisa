@@ -1,0 +1,85 @@
+/* ===========================
+   BASE STYLES
+=========================== */
+.Forecast-inf {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 75px;
+}
+
+.days {
+    width: 100%;
+    padding: 20px 40px;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--back-box);
+    border-radius: 20px;
+}
+
+.day-box {
+    width: 20%;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--back-box2);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+.day-box img {
+    width: 80px;
+    height: auto;
+}
+
+.days strong, 
+.days p {
+    color: var(--color-text2);
+    text-transform: capitalize;
+    font-size: 16px;
+}
+
+/* ===========================
+   RESPONSIVE STYLES
+=========================== */
+
+/* <=1440px */
+@media (max-width: 1440px) {
+    .Forecast-inf { margin-top: 30px; }
+    .days { padding: 20px 30px; gap: 12px; }
+    .day-box { height: 150px; }
+    .day-box img { width: 70px; }
+    .days strong, .days p { font-size: 14px; }
+}
+
+/* <=1240px */
+@media (max-width: 1240px) {
+    .day-box { height: 130px; }
+    .day-box img { width: 60px; }
+    .days strong, .days p { font-size: 12px; }
+}
+
+/* <=970px (Tablet & Mobile) */
+@media (max-width: 970px) {
+    .Forecast-inf { margin-top: 50px; }
+
+    .days {
+        padding: 20px 0;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .day-box {
+        width: 70%;
+        height: 200px;
+    }
+
+    .day-box img { width: 100px; }
+    .days strong, .days p { font-size: 16px; }
+}

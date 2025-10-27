@@ -1,0 +1,43 @@
+/* ===========================
+   BASE STYLES
+=========================== */
+
+.signUp-container{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.signUp-console{
+    height: 600px;
+    width: 1200px;
+    display: flex;
+    border-radius: 20px;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.171);
+}
+
+/* ===========================
+   RESPONSIVE STYLES
+=========================== */
+
+/* <=1366PX */
+@media(max-width:1366px){
+    .signUp-console {width: 1000px; height: 500px;}
+}
+
+/* <=1080PX */
+@media(max-width:1180px){
+    .signUp-console {width: 800px; height: 400px;}
+}
+
+/* <=910PX */
+@media(max-width:910px){
+    .signUp-console {width: 400px; height: 400px;}
+}
+
+/* <=480PX */
+@media(max-width:480px){
+    .signUp-console {width: 300px; height: 400px;}
+}
